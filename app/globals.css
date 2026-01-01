@@ -1,26 +1,110 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Previous palette (for quick rollback)
+     background: #f5f6fb;
+     foreground: #0b1420;
+     muted: #e4e8f4;
+     muted-foreground: #5b647c;
+     card: #ffffff;
+     border: #dce1ef;
+     primary: #0ea5e9;
+     primary-foreground: #f0f9ff;
+     secondary: #f97316;
+  */
+  --background: #f9fafb;
+  --foreground: #0b0d11;
+  --muted: #f1f3f5;
+  --muted-foreground: #5c6069;
+  --card: #ffffff;
+  --border: #e4e6eb;
+  --primary: #1f2933;
+  --primary-foreground: #f9fafb;
+  --secondary: #3d4652;
+  --glow-1: rgba(255, 214, 194, 0.6);
+  --glow-2: rgba(194, 215, 255, 0.55);
+}
+
+.dark {
+  /* Previous dark palette (for quick rollback)
+     background: #050b15;
+     foreground: #e2e8f5;
+     muted: #0b172c;
+     muted-foreground: #96a2c8;
+     card: #081123;
+     border: #192541;
+     primary: #38bdf8;
+     primary-foreground: #03111f;
+     secondary: #f4a259;
+  */
+  --background: #050506;
+  --foreground: #ededf0;
+  --muted: #101113;
+  --muted-foreground: #9ea0a8;
+  --card: #0c0d10;
+  --border: #1c1d22;
+  --primary: #f3f4f6;
+  --primary-foreground: #060606;
+  --secondary: #8d8f98;
+  --glow-1: rgba(255, 181, 132, 0.22);
+  --glow-2: rgba(131, 187, 255, 0.2);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-heading);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 22% 10%, var(--glow-1), transparent 55%),
+    radial-gradient(circle at 78% 0%, var(--glow-2), transparent 45%),
+    var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), "Poppins", sans-serif;
+}
+
+::selection {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.bg-grid {
+  background-color: var(--background);
+  background-image: radial-gradient(
+      circle at 1px 1px,
+      rgba(31, 41, 51, 0.12) 1px,
+      transparent 0
+    ),
+    radial-gradient(
+      circle at 1px 1px,
+      rgba(99, 102, 111, 0.06) 1px,
+      transparent 0
+    );
+  background-size: 120px 120px, 60px 60px;
 }
