@@ -11,13 +11,14 @@ export const navItems = [
 
 export const heroContent = {
   name: "Vinay Patel",
-  title: "Frontend Developer & MCA Candidate",
+  title: "Backend Engineering Intern & MCA Candidate",
   tagline:
     "Crafting intuitive, performant digital experiences with modern web tooling.",
   roles: [
-    "Full Stack Developer",
+    "Backend Engineer",
+    "Aspiring Full-Stack Software Engineer",
     "Cloud & DevOps Enthusiast",
-    "Exploring AI/ML Applications",
+    "AI/ML Application Explorer",
   ],
   resumeUrl: "/VinaykumarPatel_Resume.pdf",
   image: "/profile5.jpg",
@@ -37,11 +38,11 @@ export const heroContent = {
 
 export const aboutContent = {
   description:
-    "I am an MCA candidate with strong hands-on experience in building scalable full-stack applications, microservices-based systems, and ML-driven solutions. I enjoy designing clean architectures, developing performant APIs, and translating complex problem statements into reliable, user-centric software products deployed on cloud and serverless platforms.",
+    "I am an MCA candidate and Backend Engineering Intern with hands-on experience in building scalable, cloud-native systems, microservices-based architectures, and ML-driven applications. I specialize in designing clean backend architectures, developing production-grade APIs, and deploying reliable systems using Docker, Kubernetes, CI/CD pipelines, and AWS.",
   highlights: [
-    "2+ years of academic, internship, and project experience across full-stack, backend, and ML systems.",
-    "Hands-on experience with microservices architecture, cloud deployment, and CI/CD workflows.",
-    "Strong focus on clean code, scalable system design, performance optimization, and real-world problem solving.",
+    "Hands-on experience in software development, microservices-based architecture, serverless architecture, and ML-driven applications through academics, internships, and real-world projects.",
+    "Strong exposure to cloud-native development using Docker, Kubernetes, AWS, and CI/CD pipelines for scalable deployments.",
+    "Focused on clean code, production-grade full-stack development, system design, and performance optimization for real-world problem solving.",
   ],
 };
 
@@ -52,7 +53,7 @@ export const education = [
     degree: "Master of Computer Application (MCA)",
     timeline: "Jul 2024 – Present",
     location: "Mumbai, India",
-    details: ["CGPA: 9.07/10 across the first two semesters."],
+    details: ["CGPA: 9.07/10 (across three semesters)."],
   },
   {
     school: "SICSR, Symbiosis International University",
@@ -143,23 +144,24 @@ export const experience = [
         timeline: "Jan 2026 – Present",
         duration: "Ongoing",
         achievements: [
-          "Working on backend development for a WhatsApp-based AI chatbot platform under the PaisaSmart product, focused on improving user engagement and response efficiency.",
-          "Designing and maintaining scalable microservices using Python with strong adherence to OOPS principles and clean architecture.",
-          "Developing and integrating RESTful APIs and third-party services to support chatbot workflows and financial use cases.",
-          "Managing and optimizing both SQL and NoSQL databases to ensure high availability, data integrity, and performance.",
-          "Collaborating closely with AI/ML engineers and product owners to translate business requirements into efficient technical solutions.",
-          "Implementing algorithmic logic with space and time optimization, applying strong data structures and problem-solving concepts.",
-          "Supporting cloud-based deployments and contributing to distributed system design for reliable and scalable backend services.",
+          "Contributing to backend development of an AI-powered WhatsApp investment advisory chatbot under the PaisaSmart product.",
+          "Designing and maintaining scalable backend services and REST APIs using Python (FastAPI).",
+          "Handling SQL and NoSQL databases, schema migrations, and performance optimizations.",
+          "Supporting cloud-native deployments using Docker, Kubernetes, AWS, and GitHub Actions (CI/CD).",
+          "Collaborating with AI/ML engineers and product stakeholders to translate business requirements into backend solutions.",
         ],
         stack: [
           "Python",
-          "REST APIs",
+          "FastAPI",
           "Microservices",
+          "REST APIs",
           "SQL",
           "NoSQL",
-          "Cloud Deployment",
-          "Distributed Systems",
-          "Git",
+          "Docker",
+          "Kubernetes",
+          "AWS",
+          "GitHub Actions",
+          "CI/CD",
         ],
       },
     ],
@@ -403,6 +405,7 @@ export const skills = [
       { name: "JavaScript" },
       { name: "TypeScript" },
       { name: "HTML/CSS" },
+      { name: "PHP" },
     ],
   },
   {
@@ -419,6 +422,7 @@ export const skills = [
     category: "Backend & APIs",
     items: [
       { name: "Spring Boot" },
+      { name: "FastAPI" },
       { name: "Node.js" },
       { name: "Express.js" },
       { name: "REST APIs" },
@@ -430,18 +434,20 @@ export const skills = [
     items: [
       { name: "MySQL" },
       { name: "MongoDB" },
-      { name: "Firebase (Firestore, Realtime DB)" },
+      { name: "ScyllaDB" },
+      { name: "Firebase (Cloud Firestore)" },
       { name: "SQLite" },
     ],
   },
   {
     category: "Cloud & DevOps",
     items: [
-      { name: "AWS EC2" },
+      { name: "AWS" },
       { name: "Oracle Cloud" },
       { name: "Docker" },
       { name: "Kubernetes" },
       { name: "Jenkins" },
+      { name: "Github Actions" },
       { name: "CI/CD Pipelines" },
     ],
   },
@@ -470,6 +476,10 @@ export const skills = [
     items: [
       { name: "Git & GitHub" },
       { name: "VS Code" },
+      { name: "IntelliJ IDEA" },
+      { name: "Eclipse" },
+      { name: "Google Colab" },
+      { name: "Firebase" },
       { name: "Android Studio" },
       { name: "Postman" },
       { name: "Figma" },
